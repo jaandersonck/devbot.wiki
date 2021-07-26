@@ -1,9 +1,7 @@
-Welcome to the devbot wiki!
+# Welcome to the devbot wiki!
 
-This wiki has two main parts:
-code reference
-bot reference
-
-Code reference is for those who want to contribute to the bot, or better understand its inner-workings.
-
-Bot reference is for any user here to understand devbot's command syntax and usage.
+## This wiki has two main parts:
+**code reference**
+For users interested in contributing to the bot through new commands and features, information on things like the command handler, etc.
+**bot reference**
+For any user that wants to learn how to use devbot.
