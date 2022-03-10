@@ -1,7 +1,8 @@
-# Welcome to the devbot wiki!
+# devbot Official Documentation
 
-This wiki has two main parts:\
-**code reference**\
-For users interested in contributing to the bot through new commands and features, information on things like the command handler, etc.\
-**bot reference**\
-For any user that wants to learn how to use devbot.
+Welcome to the official devbot documentation! Here you will find in-depth information about everything devbot has to offer, including more advanced features. 
+
+Devbot's official GitHub repository can be found at https://github.com/windingtheropes/devbot.
+Devbot's official support server can be found at https://discord.gg/VHdTt3KUZQ.
+
+If you find a bug, have feedback, or want to suggest a feature, please don't hesitate to submit an issue on GitHub, or report it in our Discord server.
